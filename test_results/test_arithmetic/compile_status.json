@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "input_file": "./input/test_arithmetic.c",
+  "tac_file": "./test_results/test_arithmetic/output.tac"
+}

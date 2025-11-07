@@ -1,0 +1,8 @@
+[SYNTAX_ERROR] Line 5, Column 8: syntax error
+=== Mini C Compiler ===
+Input file: ./input/test_with_errors.c
+
+Phase 1: Lexical and Syntax Analysis...
+✗ Parsing failed with 1 error(s)
+
+Errors written to: ./test_results/test_with_errors/errors.json

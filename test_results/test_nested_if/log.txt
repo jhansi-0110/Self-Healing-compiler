@@ -1,0 +1,15 @@
+=== Mini C Compiler ===
+Input file: ./input/test_nested_if.c
+
+Phase 1: Lexical and Syntax Analysis...
+✓ Parsing completed successfully
+
+Phase 2: Semantic Analysis...
+✓ Semantic analysis completed successfully
+
+Phase 3: Intermediate Code Generation...
+✓ TAC generation completed
+
+TAC written to: ./test_results/test_nested_if/output.tac
+
+=== Compilation Successful ===

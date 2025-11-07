@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "input_file": "input/test.c",
+  "tac_file": "demo_output/output.tac"
+}

@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "input_file": "./input/test_while_loop.c",
+  "tac_file": "./test_results/test_while_loop/output.tac"
+}

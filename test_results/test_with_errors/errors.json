@@ -1,0 +1,13 @@
+{
+  "error_count": 1,
+  "warning_count": 0,
+  "errors": [
+    {
+      "type": "SYNTAX_ERROR",
+      "line": 5,
+      "column": 8,
+      "message": "syntax error",
+      "code_snippet": ""
+    }
+  ]
+}

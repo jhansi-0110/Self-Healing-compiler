@@ -1,0 +1,13 @@
+{
+  "error_count": 1,
+  "warning_count": 0,
+  "errors": [
+    {
+      "type": "UNDECLARED_ERROR",
+      "line": 3,
+      "column": 19,
+      "message": "Undeclared variable 'x'",
+      "code_snippet": ""
+    }
+  ]
+}

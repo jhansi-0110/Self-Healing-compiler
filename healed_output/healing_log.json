@@ -1,0 +1,15 @@
+{
+  "original_file": "input/test_nested_if.c",
+  "model": "llama3.2:1b",
+  "start_time": "2025-11-07T13:57:13.350257",
+  "iterations": [
+    {
+      "iteration": 1,
+      "input_file": "input/test_nested_if.c",
+      "status": "success"
+    }
+  ],
+  "success": true,
+  "final_file": "input/test_nested_if.c",
+  "end_time": "2025-11-07T13:57:13.373923"
+}

@@ -1,0 +1,11 @@
+[UNDECLARED_ERROR] Line 3, Column 19: Undeclared variable 'x'
+=== Mini C Compiler ===
+Input file: ./input/error_undeclared.c
+
+Phase 1: Lexical and Syntax Analysis...
+✓ Parsing completed successfully
+
+Phase 2: Semantic Analysis...
+✗ Semantic analysis failed with 1 error(s) and 0 warning(s)
+
+Errors written to: ./test_results/error_undeclared/errors.json

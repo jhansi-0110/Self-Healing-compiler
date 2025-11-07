@@ -1,0 +1,8 @@
+[SYNTAX_ERROR] Line 3, Column 8: syntax error
+=== Mini C Compiler ===
+Input file: ./input/error_missing_semicolon.c
+
+Phase 1: Lexical and Syntax Analysis...
+✗ Parsing failed with 1 error(s)
+
+Errors written to: ./test_results/error_missing_semicolon/errors.json
